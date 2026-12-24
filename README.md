@@ -8,7 +8,16 @@ A DIY arc-reactor-style LED mod for my laptop lid. It is powered over USB and dr
 
 **Status:** the LEDs are soldered and working with the test sketch. The light effects come next.
 
-> **45 or 46 LEDs?** The wiring diagram, template, render and case were all drawn for 46 LEDs: 24 in the ring, 15 in the triangle and 7 in the core. My build has 45. The test sketch assumes the core is the part with one less, so check the three numbers at the top of the sketch against your own build.
+> **45 or 46 LEDs?** The wiring diagram, template, render and case were all drawn for 46 LEDs: 24 in the ring, 15 in the triangle and 7 in the core. My build has 45, because its core has one LED less:
+>
+> | Part | Drawings | My build |
+> | --- | --- | --- |
+> | Ring | 24 | 24 |
+> | Triangle | 15 | 15 |
+> | Core | 7 (6 in a circle, 1 in the middle) | 6 (5 in a circle, 1 in the middle) |
+> | **Total** | **46** | **45** |
+>
+> The test sketch is set for 45. If you follow the drawings exactly, change `CORE` to 7 at the top of the sketch.
 
 ## What's in this repo
 

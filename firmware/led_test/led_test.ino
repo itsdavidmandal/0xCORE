@@ -7,7 +7,7 @@
 // How many LEDs are soldered in each part. Change these to match your build.
 #define RING 24
 #define TRIANGLE 15
-#define CORE 6      // the drawings show 7
+#define CORE 6      // 5 in a circle + 1 in the middle (the drawings show 7)
 #define N (RING + TRIANGLE + CORE)   // 45
 
 CRGB leds[N];
