@@ -8,7 +8,7 @@ A DIY arc-reactor-style LED mod for my laptop lid. It is powered over USB and dr
 
 **Status:** the LEDs are soldered and working with the test sketch. The light effects come next.
 
-> **45 or 46 LEDs?** The wiring diagram, template, render and case were all drawn for 46 LEDs: 24 in the ring, 15 in the triangle and 7 in the core. My build has 45, because its core has one LED less:
+> **45 or 46 LEDs?** The wiring diagram, template, render and case were all drawn for 46 LEDs: 24 in the ring, 15 in the triangle and 7 in the core. My build has 45. One LED in the small core circle was not working, so I made that circle with 5 LEDs instead of 6:
 >
 > | Part | Drawings | My build |
 > | --- | --- | --- |
@@ -107,6 +107,7 @@ Download [`render/arc-ring-lid-mod.html`](render/arc-ring-lid-mod.html) and open
 | LEDs did not work through the breadboard | The breadboard was faulty. I wired straight to the board's pins. |
 | The last 3 LEDs of the strip stayed dark | A sharp bend near LED 33 had broken the data line. Cut the strip where it needs to turn, and don't fold it. |
 | The core stayed dark after soldering | I suspected a bad joint on the 5V pad of the first core LED. Check that pad, then DO to DIN, then GND. Both 5V pads on an LED are connected, so you can use the other one. |
+| One LED in the core circle did not work | I left it out, so the circle has 5 LEDs instead of 6, and set `CORE` to 6 in the code (5 in the circle plus 1 in the middle). |
 
 ## License
 
