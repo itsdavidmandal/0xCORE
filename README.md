@@ -85,7 +85,7 @@ The test repeats three steps:
 | Sketch | What it does | Status |
 | --- | --- | --- |
 | [`led_test`](firmware/led_test/led_test.ino) | Checks every LED | Working |
-| [`heartbeat`](firmware/heartbeat/heartbeat.ino) | The core beats like a heart (lub-dub, pause), and each beat spreads out to the triangle and ring | Not tested on the lid yet |
+| [`heartbeat`](firmware/heartbeat/heartbeat.ino) | The core beats like a heart (lub-dub, pause), and each beat spreads out to the triangle and ring | Working |
 
 Other effects such as pulse, wave, spin and constant light will follow. Each gets its own folder, for example `firmware/pulse/pulse.ino`, because the Arduino IDE joins all the `.ino` files in one folder into a single program.
 
