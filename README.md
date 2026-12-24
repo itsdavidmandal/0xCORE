@@ -6,7 +6,7 @@ A DIY arc-reactor-style LED mod for my laptop lid. It is powered over USB and dr
 
 *This is a 3D render, not a photo.*
 
-**Status:** the LEDs are soldered and working with the test sketch. The light effects come next.
+**Status:** the LEDs are soldered and working with the test sketch. Light effects are being added one at a time.
 
 > **45 or 46 LEDs?** The wiring diagram, template, render and case were all drawn for 46 LEDs: 24 in the ring, 15 in the triangle and 7 in the core. My build has 45. One LED in the small core circle was not working, so I made that circle with 5 LEDs instead of 6:
 >
@@ -17,7 +17,7 @@ A DIY arc-reactor-style LED mod for my laptop lid. It is powered over USB and dr
 > | Core | 7 (6 in a circle, 1 in the middle) | 6 (5 in a circle, 1 in the middle) |
 > | **Total** | **46** | **45** |
 >
-> The test sketch is set for 45. If you follow the drawings exactly, change `CORE` to 7 at the top of the sketch.
+> The sketches in this repo are set for 46, to match the drawings. If your build has 45 like mine, change `CORE` to 6 at the top of the sketch.
 
 ## What's in this repo
 
@@ -85,8 +85,9 @@ The test repeats three steps:
 | Sketch | What it does | Status |
 | --- | --- | --- |
 | [`led_test`](firmware/led_test/led_test.ino) | Checks every LED | Working |
+| [`heartbeat`](firmware/heartbeat/heartbeat.ino) | The core beats like a heart (lub-dub, pause), and each beat spreads out to the triangle and ring | Not tested on the lid yet |
 
-Effects such as pulse, beat, wave, spin and constant light will be added one at a time. Each gets its own folder, for example `firmware/pulse/pulse.ino`, because the Arduino IDE joins all the `.ino` files in one folder into a single program.
+Other effects such as pulse, wave, spin and constant light will follow. Each gets its own folder, for example `firmware/pulse/pulse.ino`, because the Arduino IDE joins all the `.ino` files in one folder into a single program.
 
 ## 3D-printed case
 
@@ -107,7 +108,7 @@ Download [`render/arc-ring-lid-mod.html`](render/arc-ring-lid-mod.html) and open
 | LEDs did not work through the breadboard | The breadboard was faulty. I wired straight to the board's pins. |
 | The last 3 LEDs of the strip stayed dark | A sharp bend near LED 33 had broken the data line. Cut the strip where it needs to turn, and don't fold it. |
 | The core stayed dark after soldering | I suspected a bad joint on the 5V pad of the first core LED. Check that pad, then DO to DIN, then GND. Both 5V pads on an LED are connected, so you can use the other one. |
-| One LED in the core circle did not work | I left it out, so the circle has 5 LEDs instead of 6, and set `CORE` to 6 in the code (5 in the circle plus 1 in the middle). |
+| One LED in the core circle did not work | I left it out, so the circle has 5 LEDs instead of 6, and I set `CORE` to 6 in the code I upload to my board (5 in the circle plus 1 in the middle). |
 
 ## License
 
